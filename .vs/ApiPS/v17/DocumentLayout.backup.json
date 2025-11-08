@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\interfaces\\repositories\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\interfaces\\repositories\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\controllers\\enderecocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\controllers\\enderecocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\interfaces\\ipessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\interfaces\\ipessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\interfaces\\repositories\\enderecorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\interfaces\\repositories\\enderecorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\interfaces\\ienderecorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\interfaces\\ienderecorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\models\\pessoaenderecoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\models\\pessoaenderecoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\models\\pessoas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\models\\pessoas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\models\\enderecos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\models\\enderecos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\views\\pessoa\\cadastrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\views\\pessoa\\cadastrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\controllers\\pessoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\controllers\\pessoacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\views\\pessoa\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\views\\pessoa\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|c:\\users\\eduar\\onedrive\\documentos\\projetos\\ps_cruddapper\\apips\\wwwroot\\js\\viacep.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{86308C72-99AC-4935-B5B6-77C148368206}|ApiPS\\ApiPS.csproj|solutionrelative:apips\\wwwroot\\js\\viacep.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 165,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiPS\\appsettings.json",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\appsettings.json",
+              "RelativeToolTip": "ApiPS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-16T23:37:16.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ApiPS\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T17:09:58.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PessoaEnderecoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Models\\PessoaEnderecoViewModel.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Models\\PessoaEnderecoViewModel.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Models\\PessoaEnderecoViewModel.cs",
+              "RelativeToolTip": "ApiPS\\Models\\PessoaEnderecoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T17:07:50.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Enderecos.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Models\\Enderecos.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Models\\Enderecos.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Models\\Enderecos.cs",
+              "RelativeToolTip": "ApiPS\\Models\\Enderecos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T17:07:49.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PessoaController.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Controllers\\PessoaController.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Controllers\\PessoaController.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Controllers\\PessoaController.cs",
+              "RelativeToolTip": "ApiPS\\Controllers\\PessoaController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwCQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T00:19:55.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Cadastrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Views\\Pessoa\\Cadastrar.cshtml",
+              "RelativeDocumentMoniker": "ApiPS\\Views\\Pessoa\\Cadastrar.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Views\\Pessoa\\Cadastrar.cshtml",
+              "RelativeToolTip": "ApiPS\\Views\\Pessoa\\Cadastrar.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-29T15:41:38.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EnderecoController.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Controllers\\EnderecoController.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Controllers\\EnderecoController.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Controllers\\EnderecoController.cs",
+              "RelativeToolTip": "ApiPS\\Controllers\\EnderecoController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T00:15:11.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPessoaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Interfaces\\IPessoaRepository.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Interfaces\\IPessoaRepository.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Interfaces\\IPessoaRepository.cs",
+              "RelativeToolTip": "ApiPS\\Interfaces\\IPessoaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T00:26:47.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PessoaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Interfaces\\Repositories\\PessoaRepository.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Interfaces\\Repositories\\PessoaRepository.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Interfaces\\Repositories\\PessoaRepository.cs",
+              "RelativeToolTip": "ApiPS\\Interfaces\\Repositories\\PessoaRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T01:24:01.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnderecoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Interfaces\\Repositories\\EnderecoRepository.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Interfaces\\Repositories\\EnderecoRepository.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Interfaces\\Repositories\\EnderecoRepository.cs",
+              "RelativeToolTip": "ApiPS\\Interfaces\\Repositories\\EnderecoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T00:14:25.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEnderecoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Interfaces\\IEnderecoRepository.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Interfaces\\IEnderecoRepository.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Interfaces\\IEnderecoRepository.cs",
+              "RelativeToolTip": "ApiPS\\Interfaces\\IEnderecoRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T15:15:52.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Program.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Program.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Program.cs",
+              "RelativeToolTip": "ApiPS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T17:22:01.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Views\\Pessoa\\Editar.cshtml",
+              "RelativeDocumentMoniker": "ApiPS\\Views\\Pessoa\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Views\\Pessoa\\Editar.cshtml",
+              "RelativeToolTip": "ApiPS\\Views\\Pessoa\\Editar.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-29T01:35:52.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ViaCep.js",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\wwwroot\\js\\ViaCep.js",
+              "RelativeDocumentMoniker": "ApiPS\\wwwroot\\js\\ViaCep.js",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\wwwroot\\js\\ViaCep.js",
+              "RelativeToolTip": "ApiPS\\wwwroot\\js\\ViaCep.js",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2024-12-29T02:30:29.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Pessoas.cs",
+              "DocumentMoniker": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Models\\Pessoas.cs",
+              "RelativeDocumentMoniker": "ApiPS\\Models\\Pessoas.cs",
+              "ToolTip": "C:\\Users\\eduar\\OneDrive\\Documentos\\Projetos\\PS_CrudDapper\\ApiPS\\Models\\Pessoas.cs",
+              "RelativeToolTip": "ApiPS\\Models\\Pessoas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-29T15:21:38.378Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
